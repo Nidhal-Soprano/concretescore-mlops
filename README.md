@@ -33,6 +33,40 @@ Telecharger le dataset officiel UCI et extraire Concrete_Data.xls dans data/raw/
 ## Exploration
 Notebook : notebooks/01_exploration.ipynb
 
+## Pipeline Machine Learning
+
+Executer les commandes suivantes depuis la racine du projet :
+
+    python src/data_process.py
+    python src/split.py
+    python src/train.py
+    python src/eval.py
+
+## Preparation des donnees
+
+- Observations initiales : 1030
+- Doublons supprimes : 25
+- Observations conservees : 1005
+- Train : 804 observations
+- Test : 201 observations
+- Seed : 42
+
+## Modele baseline
+
+LinearRegression avec 8 variables explicatives.
+
+| Metrique | Train | Test |
+|---|---:|---:|
+| RMSE | 10.26217805950752 | 10.265439269129672 |
+| MAE | 8.156361267356845 | 8.123986657141181 |
+| R2 | 0.5941430545573256 | 0.6323798805471557 |
+
+## Reproductibilite
+
+Deux executions locales successives ont produit des fichiers metrics.json identiques.
+La reproductibilite sur une autre machine reste a valider avec DVC.
+
 ## Etat du projet
-Initialisation et exploration des donnees terminees.
-Les metriques du modele seront ajoutees apres entrainement et evaluation.
+
+Initialisation, exploration et modularisation Machine Learning terminees.
+Prochaine etape : DVC, stockage distant et Docker.
