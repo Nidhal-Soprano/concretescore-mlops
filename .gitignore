@@ -6,3 +6,4 @@ data/
 models/
 reports/
 .env
+__pycache__/
