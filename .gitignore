@@ -1,9 +1,10 @@
 .venv/
-pycache/
 *.py[cod]
 .ipynb_checkpoints/
-data/
 models/
 reports/
 .env
 __pycache__/
+data/raw/concrete.zip
+data/raw/Concrete_Readme.txt
+data/processed/
